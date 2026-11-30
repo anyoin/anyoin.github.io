@@ -130,6 +130,9 @@ dd { margin: 0; }
 .notice-tag { margin: 0 0 8px; font-family: var(--mincho); font-size: 13px; letter-spacing: .26em; color: var(--shu); }
 .notice h3 { font-size: 26px; letter-spacing: .16em; }
 .notice-list { margin-top: 1.6em; }
+.notice-lead { margin: 1em 0 0; font-size: 15px; }
+.nw { display: inline-block; }
+.tentative { display: inline-block; margin-left: .2em; padding: 0 .7em; border: 1px solid var(--shu); color: var(--shu); font-family: var(--mincho); font-size: 12px; letter-spacing: .2em; line-height: 1.8; white-space: nowrap; }
 .note { margin: 1.4em 0 0; font-size: 13px; color: var(--ink-soft); }
 
 /* ---------- 拝観 ---------- */
